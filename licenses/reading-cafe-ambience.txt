@@ -1,0 +1,10 @@
+Reading Café ambience
+
+Source: “Cafe/Coffee shop” by Ultra-Edward
+https://freesound.org/people/Ultra-Edward/sounds/823831/
+Source audio: https://cdn.freesound.org/previews/823/823831_16786392-hq.mp3
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Modified for this app: excerpt at 00:31, filtered, leveled, gently limited and
+crossfaded into a 17-second mono MP3 loop. No music or other sounds added.

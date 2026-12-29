@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>독후감 앱 업데이트</title>
+    <meta name="theme-color" content="#F3F3F8" />
+    <style>
+      @font-face {
+        font-family: "Pretendard Variable";
+        src: url("./fonts/PretendardVariable.woff2") format("woff2");
+        font-weight: 45 920;
+        font-display: swap;
+      }
+      body {
+        font:
+          13px/1.6 "Pretendard Variable", system-ui,
+          sans-serif;
+        background: #F3F3F8;
+        color: #1B1B26;
+        margin: 0;
+        padding: 32px 24px;
+      }
+      main {
+        max-width: 480px;
+        margin: 8vh auto;
+        padding: 24px;
+        background: #FFFFFF;
+        border: 1px solid #EFEFF6;
+        border-radius: 26px;
+        box-shadow: 0 12px 24px -16px rgba(40,40,90,.21), 0 2px 6px rgba(40,40,90,.035);
+      }
+      h1 {
+        font-size: 24px;
+        font-weight: 800;
+      }
+      button,
+      a {
+        display: block;
+        padding: 14px 20px;
+        margin: 20px 0;
+        border-radius: 16px;
+      }
+      button {
+        border: 0;
+        background: #FF5449;
+        color: #1B1B26;
+        font: 600 14px/1.4 "Pretendard Variable", system-ui, sans-serif;
+        width: 100%;
+        box-shadow: 0 13px 22px -9px rgba(255,112,73,.7);
+      }
+      a {
+        color: #9D3029;
+      }
+      small {
+        color: #636375;
+      }
+      #status {
+        white-space: pre-wrap;
+      }
+      button:disabled {
+        background: #EFEFF6;
+        color: #8E8EA0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>새 독후감 앱으로 업데이트</h1>
+      <p>작성 중인 글을 먼저 저장하고, 다른 독후감 앱 창은 닫아 주세요.</p>
+      <p>
+        책·독후감·사진·로그인 정보는 삭제하지 않습니다. 앱 실행 파일만 새로
+        확인합니다.
+      </p>
+      <button id="update">최신 앱 적용하기</button>
+      <p id="status" role="status">인터넷에 연결한 상태에서 눌러 주세요.</p>
+      <a href="./#home">서재로 돌아가기</a
+      ><small
+        >이 화면 대신 예전 서재가 나타나면 홈 화면 앱과 Safari의 독후감 탭을
+        모두 닫은 뒤 이 링크를 다시 열어 주세요.</small
+      >
+    </main>
+    <script src="./update.js"></script>
+  </body>
+</html>

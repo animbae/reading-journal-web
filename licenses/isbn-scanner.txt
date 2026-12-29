@@ -1,0 +1,11 @@
+ISBN scanner dependencies
+
+@zxing/library 0.21.3
+  https://github.com/zxing-js/library
+  See zxing-library-0.21.3.txt, including upstream ZXing terms and notices.
+
+ts-custom-error 3.3.1
+  See ts-custom-error-3.3.1.txt.
+
+@zxing/text-encoding 0.9.0
+  See zxing-text-encoding.txt.

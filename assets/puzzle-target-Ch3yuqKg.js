@@ -1,0 +1,1 @@
+function y(M,e,{x:i,y:m,width:u,height:f,radius:p},n=0){const t=u/2,a=f/2,c=Math.max(0,Math.min(p,t,a)),h=Math.abs(M-(i+t)),s=Math.abs(e-(m+a));if(h>t+n||s>a+n)return!1;const x=Math.max(0,h-(t-c)),o=Math.max(0,s-(a-c));return x*x+o*o<=(c+n)**2+1e-9}export{y as p};
